@@ -1,7 +1,7 @@
 # Kotamangalam Offline-First Disaster Mesh
 
 Android (Kotlin + Jetpack Compose) prototype for the **"When the Network Goes Down"** hackathon challenge. Works in **airplane mode** with Bluetooth and Wi-Fi enabled—no internet, no cell towers, no central server.
-
+its still a prototype idea and need a bigger mesh for contacting its now only available in p2p basis
 ## Implemented Architecture
 
 1. **Permissions & Foreground Service** ([PermissionConfig.kt](file:///c:/Users/AQUL/Desktop/offline%20disaster%20mesh/app/src/main/java/com/disastermesh/app/permissions/PermissionConfig.kt), [PermissionScreen.kt](file:///c:/Users/AQUL/Desktop/offline%20disaster%20mesh/app/src/main/java/com/disastermesh/app/permissions/PermissionScreen.kt))
